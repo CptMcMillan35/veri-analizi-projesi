@@ -2,7 +2,7 @@
 
 Sigorta masrafı tahmini (regresyon) ve diyabet tahmini (sınıflandırma).
 
-**Öğrenci:** Murat [SOYAD] · **No:** [NUMARA] · **Ders:** Veri Analizi (Dr. Öğr. Üyesi Hüseyin Yanık)
+**Öğrenci:** Murat Köreken · **No:** 24430070039 · **Ders:** Veri Analizi (Dr. Öğr. Üyesi Hüseyin Yanık)
 
 ## Problem ve Amaç
 1. Kişinin özelliklerinden yıllık sağlık sigortası masrafını tahmin etmek.
